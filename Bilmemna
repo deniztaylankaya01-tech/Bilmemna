@@ -1,0 +1,20 @@
+-- Basit GUI Örneği
+local ScreenGui = Instance.new("ScreenGui")
+local Frame = Instance.new("Frame")
+local Button = Instance.new("TextButton")
+
+ScreenGui.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+
+Frame.Parent = ScreenGui
+Frame.BackgroundColor3 = Color3.fromRGB(50, 50, 50)
+Frame.Position = UDim2.new(0.4, 0, 0.4, 0)
+Frame.Size = UDim2.new(0, 200, 0, 100)
+
+Button.Parent = Frame
+Button.BackgroundColor3 = Color3.fromRGB(100, 100, 255)
+Button.Size = UDim2.new(0, 200, 0, 50)
+Button.Text = "Bana Bas!"
+
+Button.MouseButton1Click:Connect(function()
+    print("Butona basıldı!")
+end)
